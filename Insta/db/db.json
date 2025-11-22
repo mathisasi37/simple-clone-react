@@ -1,0 +1,109 @@
+{
+  "posts": [
+    {
+      "id": "101",
+      "user_id": 1,
+      "username": "john_doe",
+      "image_url": "./src/assets/photoid1.jpeg",
+      "post_image": "./src/assets/set.jpeg",
+      "caption": "Sunset vibes 🌅",
+      "likes": [
+        2,
+        3
+      ],
+      "comments": [
+        201,
+        202
+      ],
+      "created_at": "2025-11-08T13:55:00Z"
+    },
+    {
+      "id": "102",
+      "user_id": 2,
+      "username": "emma_rose",
+      "image_url": "./src/assets/photoid2.jpeg",
+      "post_image": "./src/assets/coffee.jpeg",
+      "caption": "Morning coffee ☕️",
+      "likes": [
+        1
+      ],
+      "comments": [
+        203
+      ],
+      "created_at": "2025-11-08T09:15:00Z"
+    },
+    {
+      "id": "103",
+      "user_id": 3,
+      "username": "ana_de",
+      "image_url": "./src/assets/photoid3.jpeg",
+      "post_image": "./src/assets/yummy.jpeg",
+      "caption": "yummy matters ☕️",
+      "likes": [
+        6,
+        9
+      ],
+      "comments": [
+        552,
+        789
+      ],
+      "created_at": "2025-6-06T05:15:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "user_id": 1,
+    "username": "john",
+    "image_url": "./src/assets/photoid1.jpeg"
+  },
+  "suggestion": [
+    {
+      "id": "101",
+      "user_id": 1,
+      "username": "john_doe",
+      "image_url": "./src/assets/photoid1.jpeg"
+    },
+    {
+      "id": "102",
+      "user_id": 2,
+      "username": "emma_rose",
+      "image_url": "./src/assets/photoid2.jpeg"
+    },
+    {
+      "id": "103",
+      "user_id": 3,
+      "username": "ana_de",
+      "image_url": "./src/assets/photoid3.jpeg"
+    },
+    {
+      "id": "104",
+      "user_id": 4,
+      "username": "ana_de_arams",
+      "image_url": "./src/assets/photoid3.jpeg"
+    }
+  ],
+  "story": [
+    {
+      "id": "101",
+      "user_id": 1,
+      "username": "john_doe",
+      "image_url": "./src/assets/photoid1.jpeg",
+      "post_image": "./src/assets/s1.jpg"
+    },
+    {
+      "id": "102",
+      "user_id": 2,
+      "username": "emma_rose",
+      "image_url": "./src/assets/photoid2.jpeg",
+      "post_image": "./src/assets/s2.jpg"
+    },
+    {
+      "id": "103",
+      "user_id": 3,
+      "username": "ana_de",
+      "image_url": "./src/assets/photoid3.jpeg",
+      "post_image": "./src/assets/s3.jpg"
+    }
+  ],
+  "followers": []
+}
